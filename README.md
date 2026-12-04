@@ -1,2 +1,1 @@
-# tanya22
-Personal profile and portfolio showcasing my learning journey, projects, and interests in Data Science, Machine Learning, Generative AI, and Agentic AI
+A growing collection of code, experiments and hands-on projects exploring Python, Data Science, Machine Learning and Artificial Intelligence — turning curiosity into practical skills, one project at a time.
